@@ -1,4 +1,9 @@
 # ChatGPT Prompt Engineering Templates
+
+> **Status:** Finished. Superseded by [prompt-kit](https://github.com/josephrobertlopez/prompt-kit).
+>
+> **Family:** Prompt engineering
+
 ## Get 3x Better Responses with Copy-Paste Templates
 
 🎯 **Learn 4 techniques in 5 minutes. See dramatic results immediately.**
